@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises';
-const target = 'https://thetbeck.github.io/ESTUDIO-CINE.BECK/';
-const page = (path) => '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=' + target + path + '"><link rel="canonical" href="' + target + path + '"><title>Estudio CINE.BECK</title><a href="' + target + path + '">Estudio CINE.BECK</a></html>';
+const target = 'https://thetbeck.github.io/STUDIO-PHOTON/';
+const page = (path) => '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=' + target + path + '"><link rel="canonical" href="' + target + path + '"><title>Studio Photon</title><a href="' + target + path + '">Studio Photon</a></html>';
 await mkdir('dist', { recursive: true });
 await writeFile('dist/index.html', page('pt/'));
 for (const lang of ['pt', 'en', 'it']) {
@@ -10,4 +10,4 @@ for (const lang of ['pt', 'en', 'it']) {
 }
 await writeFile('dist/robots.txt', 'User-agent: *\nAllow: /\n');
 await writeFile('dist/.nojekyll', '');
-console.log('Redirect to ESTUDIO-CINE.BECK');
+console.log('Redirect to STUDIO-PHOTON');
