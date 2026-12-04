@@ -6,3 +6,7 @@ __pycache__/
 .npm-cache/
 .build/
 .preview.pid
+
+# Alinhamento 2026-12-04: fora do git (fica no disco)
+*.bak-raiz-*
+*.bak-claude-*

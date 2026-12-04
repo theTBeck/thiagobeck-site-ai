@@ -97,7 +97,7 @@ function App(){
   },[]);
   useEffect(()=>{
     document.documentElement.lang=lang==='pt'?'pt-BR':lang;
-    document.title='Estudio CINE.BECK — '+text(ui.role,lang);
+    document.title='Studio Photon — '+text(ui.role,lang);
     document.querySelector('meta[name="description"]').setAttribute('content',text(ui.heroBody,lang)+' '+text(ui.role,lang)+'.');
   },[lang]);
   useEffect(()=>{
@@ -177,7 +177,7 @@ function App(){
   return <>
     <a className="skip-link" href="#main">{tx('skip')}</a>
     <header className={'site-header '+(menu?'menu-open ':'')+(onHero?'over-hero':'')}>
-      <a href={localePath(lang)} className="brand" aria-label="Estudio CINE.BECK"><span className="brand-name brand-name--short">C.BECK</span></a>
+      <a href={localePath(lang)} className="brand" aria-label="Studio Photon"><span className="brand-name brand-name--short">C.BECK</span></a>
       <nav className="desktop-links" aria-label={tx('menu')}>{navLink('work',tx('work'))}{navLink('food-feature',tx('foodPackNav'))}{navLink('products',text(productUI.title,lang))}{navLink('about',tx('about'))}{navLink('contact',tx('contact'))}</nav>
       <div className="header-tools"><div className="language-switch" aria-label={tx('language')}>{languages.map(code=><button key={code} lang={code} aria-label={languageNames[code]} aria-pressed={lang===code} onClick={()=>changeLanguage(code)}>{code==='pt'?'PT':code.toUpperCase()}</button>)}</div>
       <button ref={menuTrigger} className={'menu-toggle '+(menu?'is-open':'')} aria-label={menu?tx('close'):tx('menu')} aria-expanded={menu} aria-controls="mega-menu" onClick={()=>setMenu(v=>!v)}><span className="menu-label">{menu?tx('close'):tx('menuLabel')}</span><span className="menu-glyph" aria-hidden="true"><i/><i/></span></button></div>
