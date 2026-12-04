@@ -1,0 +1,182 @@
+{
+  "data": "2026-10-31",
+  "originais_preservados": true,
+  "arquivos": [
+    {
+      "categoria": "JETOUR",
+      "nome": "ator-troca-cenario.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\ator-troca-cenario.mp4",
+      "bytes": 15745345,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\ator-troca-cenario.mp4",
+      "sha256": "c0f39ad16f4a44ee79da603d896c8d2999a945b69ac55c2ea01d6b0c21416e79"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "ator-tudoaomesmotempo-v1.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\ator-tudoaomesmotempo-v1.mp4",
+      "bytes": 7616347,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\ator-tudoaomesmotempo-v1.mp4",
+      "sha256": "fc536b53313b723c39ac8f8b71ee04d03abace66eff9719e268eed8d1409b74f"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-ator-na-chuva.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-ator-na-chuva.mp4",
+      "bytes": 14261275,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-ator-na-chuva.mp4",
+      "sha256": "96b2a8e0cd6b4acb2a05b3711521867f23c43b8986d8f240d85ff785fb992ce0"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-ator-na-chuva-v1.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-ator-na-chuva-v1.mp4",
+      "bytes": 11978948,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-ator-na-chuva-v1.mp4",
+      "sha256": "97ca7c6b5e35fac20d5a844ad39c3890ca48dc19cce6609b1bf1154959f4b09b"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-ator-na-chuva-v2.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-ator-na-chuva-v2.mp4",
+      "bytes": 15745345,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-ator-na-chuva-v2.mp4",
+      "sha256": "c0f39ad16f4a44ee79da603d896c8d2999a945b69ac55c2ea01d6b0c21416e79"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cenapraia-v1.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v1.mov",
+      "bytes": 30566852,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cenapraia-v1.mov",
+      "sha256": "8fef23aefea044e416a60a43add234fd1bbac5e6173b019c9aa0f2172f4455c0"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cenapraia-v2.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v2.mov",
+      "bytes": 37809957,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cenapraia-v2.mov",
+      "sha256": "80805709fcdcf46d31f9c48a667690cda0d3c230355e967e805dfdcb327c58b3"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cenapraia-v3.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v3.mov",
+      "bytes": 31948670,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cenapraia-v3.mov",
+      "sha256": "9b4a4f5629e0262ed2ded30dc77ceb3719be9327953b63db2f545b69f8728ef7"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cenapraia-v4.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v4.mov",
+      "bytes": 32276257,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cenapraia-v4.mov",
+      "sha256": "708fb6b098e0aef6d82562161bb6543cd81598f66de045fa9424226e7ecb26de"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cidade-v1.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cidade-v1.mp4",
+      "bytes": 29918639,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cidade-v1.mp4",
+      "sha256": "733ef59a99f9811806119dc1cce4c93c3016c6a3333a8421861e3fa5bba037bc"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cidade-v2.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cidade-v2.mp4",
+      "bytes": 11946181,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cidade-v2.mp4",
+      "sha256": "595efe4a8c310dbab1022f2464093382ce1489742294de303178d065f285e8c0"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-cidade-v3.mp4",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-cidade-v3.mp4",
+      "bytes": 14798270,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-cidade-v3.mp4",
+      "sha256": "d18e7475f38a760fac943c03e2ba8b6a4d0106442510ded5974dcab0a2069ef5"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-floresta-v01.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v01.mov",
+      "bytes": 9558521,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-floresta-v01.mov",
+      "sha256": "de8d1ff299606d080d3f13269ce88e3fcd5c282893918c4d6cf6047efbe22f79"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-floresta-v02.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v02.mov",
+      "bytes": 9421386,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-floresta-v02.mov",
+      "sha256": "dc7f4109fdc649a97f4a86044ba9dbbdf80b3096bca8b581ca9a7cd5fd4aa54a"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-floresta-v03.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v03.mov",
+      "bytes": 11488266,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-floresta-v03.mov",
+      "sha256": "0e8428359770fd25d44d26b9623fab2e4640f8c2a5560f80f30c1b25e312a6e3"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-floresta-v04.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v04.mov",
+      "bytes": 36798572,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-floresta-v04.mov",
+      "sha256": "d86950aa00700d5473699119ac8ccc3a15757f87dbc636e04db720eff73d5c33"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-floresta-v05.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v05.mov",
+      "bytes": 32714804,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-floresta-v05.mov",
+      "sha256": "c307b313b422052eefbef8832ebe0bfb2b68a6089c99ce7bf3846b9bb42d7ed2"
+    },
+    {
+      "categoria": "JETOUR",
+      "nome": "teste-floresta-v06.mov",
+      "origem": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v06.mov",
+      "bytes": 36302568,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\JETOUR\\originais\\teste-floresta-v06.mov",
+      "sha256": "4ea749d66dfdd25ca4f0b77c76a73ce5509136fed8a17699cb9913d8d5e83f5f"
+    },
+    {
+      "categoria": "RAM-MONSTER",
+      "nome": "WhatsApp Video 2026-10-31 at 11.42.42 (1).mp4",
+      "origem": "C:\\TheMASTERBeck\\RAM-MONSTER\\WhatsApp Video 2026-10-31 at 11.42.42 (1).mp4",
+      "bytes": 3121172,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\RAM-MONSTER\\originais\\WhatsApp Video 2026-10-31 at 11.42.42 (1).mp4",
+      "sha256": "1a0216b70b1743c8e664b4ff506d12c19f9f7b4d5d82fd7cad924d2247b45c3a"
+    },
+    {
+      "categoria": "RAM-MONSTER",
+      "nome": "WhatsApp Video 2026-10-31 at 11.42.42 (2).mp4",
+      "origem": "C:\\TheMASTERBeck\\RAM-MONSTER\\WhatsApp Video 2026-10-31 at 11.42.42 (2).mp4",
+      "bytes": 2109230,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\RAM-MONSTER\\originais\\WhatsApp Video 2026-10-31 at 11.42.42 (2).mp4",
+      "sha256": "606edfc3af10d89d1b949a54ec5dd2a1cceb76e316736fbdcac6160a8d7183d1"
+    },
+    {
+      "categoria": "RAM-MONSTER",
+      "nome": "WhatsApp Video 2026-10-31 at 11.42.42.mp4",
+      "origem": "C:\\TheMASTERBeck\\RAM-MONSTER\\WhatsApp Video 2026-10-31 at 11.42.42.mp4",
+      "bytes": 2813809,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\RAM-MONSTER\\originais\\WhatsApp Video 2026-10-31 at 11.42.42.mp4",
+      "sha256": "d200cee752cc1e75d77853192d5f82230e7555792044720c2f87944f4395ec7e"
+    },
+    {
+      "categoria": "RAM-MONSTER",
+      "nome": "WhatsApp Video 2026-10-31 at 11.42.43.mp4",
+      "origem": "C:\\TheMASTERBeck\\RAM-MONSTER\\WhatsApp Video 2026-10-31 at 11.42.43.mp4",
+      "bytes": 3439672,
+      "copia": "C:\\TheMASTERBeck\\cuirriculum\\02_portfolio\\RAM-MONSTER\\originais\\WhatsApp Video 2026-10-31 at 11.42.43.mp4",
+      "sha256": "abe629dfa880580e5148448aff0c5acbc644780c02060111e32897245b935718"
+    }
+  ]
+}

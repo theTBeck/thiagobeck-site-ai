@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "jetour",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 10.041666666666666,
+    "cover_time": 4
+  },
+  {
+    "slug": "ram-monster",
+    "width": 864,
+    "height": 496,
+    "fps": 24.0,
+    "duration": 30.125,
+    "cover_time": 13
+  },
+  {
+    "slug": "cup-noodles",
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976024627685547,
+    "duration": 18.059707842475568,
+    "cover_time": 9
+  },
+  {
+    "slug": "granola",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "duration": 28.583333333333332,
+    "cover_time": 16
+  },
+  {
+    "slug": "jeep-gladiator",
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976024627685547,
+    "duration": 122.12199668075857,
+    "cover_time": 40
+  },
+  {
+    "slug": "steve-spiegel",
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976024627685547,
+    "duration": 615.0727749491621,
+    "cover_time": 400
+  }
+]

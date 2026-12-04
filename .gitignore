@@ -6,3 +6,34 @@ __pycache__/
 .npm-cache/
 .build/
 .preview.pid
+
+# Alinhamento 2026-12-04: fora do git (fica no disco)
+*.bak-raiz-*
+*.bak-claude-*
+/curriculo-workspace/02_portfolio/JEEP-GLADIATOR/originais/JeepGladiator.mp4
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-cenapraia-v1.mov
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-cenapraia-v2.mov
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-cenapraia-v3.mov
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-cenapraia-v4.mov
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-cidade-v1.mp4
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-floresta-v04.mov
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-floresta-v05.mov
+/curriculo-workspace/02_portfolio/JETOUR/originais/teste-floresta-v06.mov
+/curriculo-workspace/02_portfolio/STEVE-SPIEGEL/originais/SteveSpigel-curtasequenciq.mp4
+/curriculo-workspace/03_reel/direcao-de-fotografia/originais/reel_v1_capcut_ritchie_1080p.mp4
+/curriculo-workspace/05_site/public/media/amazon-rally.mp4
+/curriculo-workspace/05_site/public/media/cinematography-reel.mp4
+/curriculo-workspace/05_site/public/media/hero-reel-novo-v1.mp4
+/curriculo-workspace/05_site/public/media/historia-davi.mp4
+/curriculo-workspace/05_site/public/media/jeep-gladiator.mp4
+/curriculo-workspace/05_site/public/media/nike-football.mp4
+/curriculo-workspace/05_site/public/media/ram-monster-performance.mp4
+/curriculo-workspace/05_site/public/media/sonic-telecine.mp4
+/curriculo-workspace/05_site/public/media/sony-bravia.mp4
+/curriculo-workspace/05_site/public/media/steve-spiegel.mp4
+/curriculo-workspace/3D Modelos/ford_f150_raptor_2021.glb
+/curriculo-workspace/novo-reel/alta-upscale/fotd-monster-performance/fotd-monster-performance.mp4
+/curriculo-workspace/novo-reel/alta-upscale/pick-up-vermelha-salto-v1.mp4
+/curriculo-workspace/novo-reel/alta-upscale/reel-novo-envio.mp4
+/curriculo-workspace/novo-reel/alta-upscale/reel-novo-v1.mov
+/curriculo-workspace/novo-reel/alta-upscale/reel_novo_alta.mov

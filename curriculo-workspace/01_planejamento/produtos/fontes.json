@@ -1,0 +1,233 @@
+[
+  {
+    "id": "H-CINEMA",
+    "title": "Higgsfield — Cinema Studio",
+    "url": "https://higgsfield.ai/cinematic-video-generator",
+    "note": "Direção de cena, referências, câmera, elenco e geração de sequências. A documentação descreve capacidades da plataforma, não resultados garantidos.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-MARKETING",
+    "title": "Higgsfield — Marketing Studio",
+    "url": "https://higgsfield.ai/marketing-studio-intro",
+    "note": "Peças de produto, UGC, anúncios, marketplace, pôsteres e motion. Produto comercial proposto: campanhas e desdobramentos.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-BOARDS",
+    "title": "Higgsfield — Storyboard / Popcorn",
+    "url": "https://higgsfield.ai/storyboard-generator",
+    "note": "Planejamento visual por referências, personagens e quadros. Usado como base para storyboards e tratamentos.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-GENJUTSU",
+    "title": "Higgsfield — Genjutsu",
+    "url": "https://higgsfield.ai/genjutsu",
+    "note": "Documenta transferência de movimento e troca de elementos de um vídeo. São operações diferentes, com revisão de continuidade necessária na oferta proposta.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-PRO",
+    "title": "Higgsfield — Professional Apps",
+    "url": "https://higgsfield.ai/apps/camera-motion",
+    "note": "Ângulos, planos, aproximações, transições, expansão de imagem e cor. O predictor de viralidade é uma estimativa da plataforma; não fundamenta promessas de alcance.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-ADS",
+    "title": "Higgsfield — Ads & Products",
+    "url": "https://higgsfield.ai/apps/ads-products",
+    "note": "Catálogo de publicidade de produto, packshot, macro, ASMR e efeitos de órbita e cenário. Presets de um mesmo resultado foram agrupados comercialmente.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-STYLE",
+    "title": "Higgsfield — Enhance & Style",
+    "url": "https://higgsfield.ai/apps/enhance-style",
+    "note": "Relighting, pele, figurino e visualização de looks. Não comprova ajuste físico de roupas.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-FACE",
+    "title": "Higgsfield — Face & Identity",
+    "url": "https://higgsfield.ai/apps/face-identity",
+    "note": "Identidade, retratos e substituição visual de personagens ou rostos.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-EDIT",
+    "title": "Higgsfield — Video Editing",
+    "url": "https://higgsfield.ai/apps/video-editing",
+    "note": "Recorte de fundo, formatos de moda e transformações gráficas.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-MOTION",
+    "title": "Higgsfield — AI Motion Designer",
+    "url": "https://higgsfield.ai/ai-motion-designer",
+    "note": "Agente para motion em ferramentas Adobe, com títulos, transições e logos. A entrega editável depende do projeto e dos aplicativos utilizados.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "H-CHANGELOG",
+    "title": "Higgsfield — Changelog",
+    "url": "https://higgsfield.ai/creator-hub/changelog",
+    "note": "Confirma Playable e diferencia a oferta geral de jogos da oferta Enterprise de playable ads. Acesso do usuário a Enterprise não foi verificado.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-APPS",
+    "title": "Runway — Creating with Apps",
+    "url": "https://help.runwayml.com/hc/en-us/articles/45570040112531-Creating-with-Apps",
+    "note": "Índice público de Apps de imagem, vídeo e áudio; referência para o mapeamento abaixo.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-EDIT",
+    "title": "Runway — Edit Studio",
+    "url": "https://help.runwayml.com/hc/en-us/articles/51683104370451-Creating-with-Edit-Studio",
+    "note": "Edição generativa de filmagem ou vídeo gerado: objetos, fundo, luz, estilo e atmosfera. A página ainda descreve alguns modos como futuros.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-PRODUCT",
+    "title": "Runway — Product Shot Video Builder",
+    "url": "https://help.runwayml.com/hc/en-us/articles/51200316594707-Product-Shot-Video-Builder",
+    "note": "Geração de filme de produto a partir de uma fotografia.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-REFS",
+    "title": "Runway — Image References",
+    "url": "https://help.runwayml.com/hc/en-us/articles/40042718905875-Creating-with-Gen-4-Image-References",
+    "note": "Referências visuais para identidade, composição, objetos e cenários; iteração e curadoria permanecem necessárias.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-IMAGE",
+    "title": "Runway — Gen-4 Image",
+    "url": "https://help.runwayml.com/hc/en-us/articles/37053594806419-Creating-with-Gen-4-Image",
+    "note": "Geração de imagens e variações para desenvolvimento visual.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-VIDEO",
+    "title": "Runway — Gen-4 Video",
+    "url": "https://help.runwayml.com/hc/en-us/articles/37327109429011-Creating-with-Gen-4-Video",
+    "note": "Geração de vídeo, reutilização de quadros, retiming e upscale. Não se oferece duração ilimitada por geração.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-SLIDES",
+    "title": "Runway — Slide Maker",
+    "url": "https://help.runwayml.com/hc/en-us/articles/52806050425235-Creating-with-Slide-Maker",
+    "note": "Criação de visuais para apresentações. Deck e arquivo editável são uma entrega de design, não uma inferência automática do output da ferramenta.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-SPEECH",
+    "title": "Runway — Generating speech from text",
+    "url": "https://help.runwayml.com/hc/en-us/articles/23859696734611-Generating-speech-from-text",
+    "note": "Voz a partir de roteiro, conforme modelo e voz selecionados.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-APPSTUDIO",
+    "title": "Runway — App Studio",
+    "url": "https://help.runwayml.com/hc/en-us/articles/56447349336467-Building-apps-with-App-Studio",
+    "note": "Construção de aplicativos para processos criativos. Não significa que a plataforma hospeda esta landing page.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-WORKFLOWS",
+    "title": "Runway — Workflows with Agent",
+    "url": "https://help.runwayml.com/hc/en-us/articles/53645211363475-Building-and-running-Workflows-with-Agent",
+    "note": "Encadeamento reutilizável de operações. Base possível para ferramentas de conteúdo sob medida.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "R-DEPRECATED",
+    "title": "Runway — Deprecated Standalone Tools",
+    "url": "https://help.runwayml.com/hc/en-us/articles/40213860628371-Deprecated-Standalone-Tools",
+    "note": "All Tools foi removido em abril de 2026; 3D Capture, 3D Texture e Motion Tracking antigos não devem ser vendidos como recursos atuais. Há migrações para Apps.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "F-HYBRID",
+    "title": "Framestore — Film & Episodic AI",
+    "url": "https://www.framestore.com/film-episodic-ai",
+    "note": "O estúdio descreve ideação generativa e ferramentas dirigidas por artistas para rigging, performance, rendering e segmentação temporal. Conteúdo recuperado pelo índice de busca; abertura direta retornou 403.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "F-CLEANUP",
+    "title": "Foundry / Framestore — Long Live The Prince",
+    "url": "https://colorway.foundry.com/insights/film-tv/framestore-machine-learning-nuke",
+    "note": "Relata remoção de logo com exemplos pintados usados no CopyCat. A exploração de preview para render final é descrita como pesquisa, não equivalência universal.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "F-ROTO",
+    "title": "Foundry — Dune: Part Two / CopyCat",
+    "url": "https://www.foundry.com/insights/machine-learning/untapped-potential-ml-vfx",
+    "note": "Relato de aplicação de aprendizado de máquina na segmentação dos olhos. Serve como referência de técnica; não comprova domínio ou licença local de Nuke.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "F-GAUSSIAN",
+    "title": "Framestore — Superman / Gaussian Splatting",
+    "url": "https://prod.framestore.com/work/superman",
+    "note": "Documenta captura volumétrica 4D para hologramas e novas perspectivas em pós. Depende de captura e infraestrutura próprias; não equivale a gerar um filme com um prompt.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "F-SERVICES",
+    "title": "Framestore — Advertising Services",
+    "url": "https://www.framestore.com/advertising/services",
+    "note": "Referência de estrutura profissional: arte, previs, pós-visualização, ambientes, efeitos, personagens e cor. Nem toda técnica listada é IA.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "F-IMMERSIVE",
+    "title": "Framestore — Immersive AI",
+    "url": "https://www.framestore.com/immersive-ai",
+    "note": "Descreve combinação de IA dirigida, geração e VFX tradicionais, incluindo doubles e re-aging.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "D-ZIVA",
+    "title": "DNEG — Ziva",
+    "url": "https://www.dneg.com/creative-technology/ziva",
+    "note": "Distingue simulação anatômica, deformação em tempo real com ML e tecnologias faciais. São ferramentas específicas, não capacidades nativas do Blender.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "I-FACE",
+    "title": "ILM — Echo / face replacement",
+    "url": "https://www.ilm.com/marvel-studios-echo-action/",
+    "note": "Relata combinação de digi-base 3D e FaceSwap para semelhança e continuidade facial. O método industrial é referência, não uma promessa de acesso ao sistema proprietário.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "B-MODEL",
+    "title": "Blender — Scene Objects",
+    "url": "https://docs.blender.org/manual/en/latest/scene_layout/object/introduction.html",
+    "note": "Distingue geometria, materiais, câmeras e dados editáveis de uma cena 3D.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "B-TRACK",
+    "title": "Blender — Motion Tracking",
+    "url": "https://docs.blender.org/manual/en/latest/movie_clip/tracking/clip/editing/index.html",
+    "note": "Tracking e reconstrução de câmera ou objeto para integração 3D; não são classificados automaticamente como IA generativa.",
+    "consulted": "2026-10-31"
+  },
+  {
+    "id": "B-PHYSICS",
+    "title": "Blender — Manual 5.2 LTS",
+    "url": "https://docs.blender.org/manual/en/latest/",
+    "note": "Manual de modelagem, simulação, render, composição e tracking. Apoia a etapa de 3D tradicional combinada com geração de imagem.",
+    "consulted": "2026-10-31"
+  }
+]

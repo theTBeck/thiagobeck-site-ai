@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="description" content="Revisão local da hero" />
+  <title>Revisão local — animação da hero</title>
+</head>
+<body>
+  <div id="root"></div>
+  <aside style="position:fixed;right:12px;bottom:12px;z-index:9999;max-width:440px;background:#141414;color:white;padding:12px;border:1px solid white;font:12px monospace">
+    <strong>Revisão local — preferência simulada apenas nesta página</strong>
+    <div style="display:flex;gap:12px;margin:8px 0">
+      <button id="qa-normal">Reiniciar entrada</button>
+      <button id="qa-reduce">Reduzir movimento</button>
+      <button id="qa-static">Reiniciar sem movimento</button>
+    </div>
+    <pre id="qa-results" style="white-space:pre-wrap;max-height:170px;overflow:auto"></pre>
+  </aside>
+  <script type="module">
+    // This separate Vite entry is not included in the production build.
+    // It exercises the real application without changing OS/browser preferences.
+    const nativeMatchMedia = window.matchMedia.bind(window);
+    const preference = new EventTarget();
+    preference.media = '(prefers-reduced-motion: reduce)';
+    preference.matches = new URLSearchParams(location.search).get('reduce') === '1';
+    window.matchMedia = query => query === preference.media ? preference : nativeMatchMedia(query);
+    const rows = [];
+    let previous;
+    let began;
+    const report = document.querySelector('#qa-results');
+    new MutationObserver(() => {
+      const root = document.querySelector('.hero-typography');
+      const motion = root?.dataset.motion;
+      if (!motion || motion === previous) return;
+      previous = motion;
+      const time = performance.now();
+      if (motion === 'playing') began = time;
+      rows.push({motion,elapsed:began ? Math.round(time-began) : null,
+        lines:root.querySelectorAll('.hero-copy-line').length,
+        opacity:getComputedStyle(root.querySelector('.hero-name-line')).opacity,
+        reduced:preference.matches});
+      report.textContent = JSON.stringify(rows, null, 2);
+    }).observe(document.querySelector('#root'), {subtree:true,attributes:true,childList:true});
+    document.querySelector('#qa-normal').onclick = () => location.assign('/qa/hero-motion.html');
+    document.querySelector('#qa-static').onclick = () => location.assign('/qa/hero-motion.html?reduce=1');
+    document.querySelector('#qa-reduce').onclick = () => {
+      preference.matches = true;
+      preference.dispatchEvent(new Event('change'));
+    };
+    await import('/src/main.jsx');
+  </script>
+</body>
+</html>

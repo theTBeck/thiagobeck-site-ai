@@ -1,0 +1,827 @@
+[
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-floresta-v06.mp4",
+    "sha256": "A7337385C60360DB8AE869D57DF59A34C8ED93BD12A4319EB8476B66D4C73F32",
+    "seconds": 20.041667,
+    "bytes": 23370348,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-floresta-v05.mp4",
+    "sha256": "C358DE839671B41787DEB6D1C444FD68C12A0CECD5BFDF88F6A4B27B4C8B89AB",
+    "seconds": 20.041667,
+    "bytes": 23992526,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-floresta-v04.mp4",
+    "sha256": "D69888425D06902A9744B4D4306D353EE61B160609EDBA3F129019BB053186C3",
+    "seconds": 20.041667,
+    "bytes": 24193026,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-floresta-v03.mp4",
+    "sha256": "F47CB428D140B2E4D6D948AF8BE5B96DDDA8B7A61330EA97282345E6A8723F39",
+    "seconds": 5.041667,
+    "bytes": 6209013,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-floresta-v02.mp4",
+    "sha256": "1DAB157BD0694662F8D68703BEC553B75F727D4D2F0D9B9B27CD3795CB204A9D",
+    "seconds": 5.041667,
+    "bytes": 6100998,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-floresta-v01.mp4",
+    "sha256": "07140DB48598085AA2AE24C23B6B0E81DD919CA8F4EFB36B08542CB108B8EA38",
+    "seconds": 5.041667,
+    "bytes": 6046262,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cidade-v3.mp4",
+    "sha256": "8CA545F30744846009B31BE88AEEA6A3F09E07D04F3230F391A77F6FAF94DC7C",
+    "seconds": 10.041667,
+    "bytes": 14784644,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cidade-v2.mp4",
+    "sha256": "BD27303DD70877ED30E034DC7944AFED00A4D62B720A6D334DDF53E52FB6B3B9",
+    "seconds": 10.041667,
+    "bytes": 11932373,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cidade-v1.mp4",
+    "sha256": "4A73B2147B1FE227574C76FAADBA3D70999AB1A8F25C10EC30FF9F242F5FEF62",
+    "seconds": 20.041667,
+    "bytes": 29933716,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cenapraia-v4.mp4",
+    "sha256": "F7FB8BA1E0CB59FCC53A326E7FDD27D4C50CE78721EB393B689A7AA741C48D2F",
+    "seconds": 20.041667,
+    "bytes": 19334375,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cenapraia-v3.mp4",
+    "sha256": "0F233150538130F40242AEE38B402489263BCAE487F3137798243EC74D0E1C51",
+    "seconds": 20.041667,
+    "bytes": 18090454,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cenapraia-v2.mp4",
+    "sha256": "21FB678418B68C866D7125D04CC5F193575A0A840780A0B0442688C022D9BC67",
+    "seconds": 20.041667,
+    "bytes": 20540104,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\versoes-envio\\teste-cenapraia-v1.mp4",
+    "sha256": "12EDED0E32EB8691FF6923688DE4638C692C64EB12F0A36526193F0A0A2B3AA6",
+    "seconds": 20.041667,
+    "bytes": 17937354,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v06.mov",
+    "sha256": "4EA749D66DFDD25CA4F0B77C76A73CE5509136FED8A17699CB9913D8D5E83F5F",
+    "seconds": 20.041667,
+    "bytes": 36302568,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v05.mov",
+    "sha256": "C307B313B422052EEFBEF8832EBE0BFB2B68A6089C99CE7BF3846B9BB42D7ED2",
+    "seconds": 20.041667,
+    "bytes": 32714804,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v04.mov",
+    "sha256": "D86950AA00700D5473699119AC8CCC3A15757F87DBC636E04DB720EFF73D5C33",
+    "seconds": 20.041667,
+    "bytes": 36798572,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v03.mov",
+    "sha256": "0E8428359770FD25D44D26B9623FAB2E4640F8C2A5560F80F30C1B25E312A6E3",
+    "seconds": 5.041667,
+    "bytes": 11488266,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v02.mov",
+    "sha256": "DC7F4109FDC649A97F4A86044BA9DBBDF80B3096BCA8B581CA9A7CD5FD4AA54A",
+    "seconds": 5.041667,
+    "bytes": 9421386,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-floresta-v01.mov",
+    "sha256": "DE8D1FF299606D080D3F13269CE88E3FCD5C282893918C4D6CF6047EFBE22F79",
+    "seconds": 5.041667,
+    "bytes": 9558521,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cidade-v3.mp4",
+    "sha256": "D18E7475F38A760FAC943C03E2BA8B6A4D0106442510DED5974DCAB0A2069EF5",
+    "seconds": 10.041667,
+    "bytes": 14798270,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cidade-v2.mp4",
+    "sha256": "595EFE4A8C310DBAB1022F2464093382CE1489742294DE303178D065F285E8C0",
+    "seconds": 10.041667,
+    "bytes": 11946181,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cidade-v1.mp4",
+    "sha256": "733EF59A99F9811806119DC1CCE4C93C3016C6A3333A8421861E3FA5BBA037BC",
+    "seconds": 20.041667,
+    "bytes": 29918639,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v4.mov",
+    "sha256": "708FB6B098E0AEF6D82562161BB6543CD81598F66DE045FA9424226E7ECB26DE",
+    "seconds": 20.041667,
+    "bytes": 32276257,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v3.mov",
+    "sha256": "9B4A4F5629E0262ED2DED30DC77CEB3719BE9327953B63DB2F545B69F8728EF7",
+    "seconds": 20.041667,
+    "bytes": 31948670,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v2.mov",
+    "sha256": "80805709FCDCF46D31F9C48A667690CDA0D3C230355E967E805DFDCB327C58B3",
+    "seconds": 20.041667,
+    "bytes": 37809957,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-cenapraia-v1.mov",
+    "sha256": "8FEF23AEFEA044E416A60A43ADD234FD1BBAC5E6173B019C9AA0F2172F4455C0",
+    "seconds": 20.041667,
+    "bytes": 30566852,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-ator-na-chuva.mp4",
+    "sha256": "96B2A8E0CD6B4ACB2A05B3711521867F23C43B8986D8F240D85FF785FB992CE0",
+    "seconds": 10.041667,
+    "bytes": 14261275,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-ator-na-chuva-v2.mp4",
+    "sha256": "C0F39AD16F4A44EE79DA603D896C8D2999A945B69AC55C2EA01D6B0C21416E79",
+    "seconds": 10.041667,
+    "bytes": 15745345,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\teste-ator-na-chuva-v1.mp4",
+    "sha256": "97CA7C6B5E35FAC20D5A844AD39C3890CA48DC19CCE6609B1BF1154959F4B09B",
+    "seconds": 10.041667,
+    "bytes": 11978948,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\ref-tudoaomesmotempo-jetour.mp4",
+    "sha256": "E59E31E2887CA7AFCB06F6AAE07CAB2D0AE9400AD67A4DA660D9B8A0AC459920",
+    "seconds": 2.84,
+    "bytes": 320160,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 848,
+        "height": 352,
+        "r_frame_rate": "60/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\ref-tudoaomesmotempo-jetour-genjutsu.mp4",
+    "sha256": "CEF1C12653275B432DDC456DAA95BC95DC2370C19B8FE1E3653CDD0A0B12A61E",
+    "seconds": 4.2,
+    "bytes": 1320743,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1016,
+        "height": 422,
+        "r_frame_rate": "30/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\ator-tudoaomesmotempo-v1.mp4",
+    "sha256": "FC536B53313B723C39AC8F8B71EE04D03ABACE66EFF9719E268EED8D1409B74F",
+    "seconds": 4.041667,
+    "bytes": 7616347,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 2206,
+        "height": 946,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\JETOUR\\ator-troca-cenario.mp4",
+    "sha256": "C0F39AD16F4A44EE79DA603D896C8D2999A945B69AC55C2EA01D6B0C21416E79",
+    "seconds": 10.041667,
+    "bytes": 15745345,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\ford-brasil-ranger-raptor-video-041223.webm",
+    "sha256": "29F26F642A3924D007A05B96CF5F71C28FA59BD127FC6A2207873F78CE3F0916",
+    "seconds": 22.4,
+    "bytes": 9653157,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 2002,
+        "height": 858,
+        "r_frame_rate": "25/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\referencias\\ford-f150-raptor-2021-SF1nvp_cnno.mp4",
+    "sha256": "5D1AC50788A7F4BCDA5A0B55183EC9056E7CC1362B3C46D5DD6BFD89AF15086C",
+    "seconds": 164.394,
+    "bytes": 38623979,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24000/1001"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\referencias\\ford-brasil-ranger-raptor-video-041223.webm",
+    "sha256": "29F26F642A3924D007A05B96CF5F71C28FA59BD127FC6A2207873F78CE3F0916",
+    "seconds": 22.4,
+    "bytes": 9653157,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 2002,
+        "height": 858,
+        "r_frame_rate": "25/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\referencias\\ford-raptor-r-scary-fast-3Du_SRpqtf4.mp4",
+    "sha256": "D18202F507B38828D40FDD760C9B6C817010361C94B40963AE2B86024BC0858F",
+    "seconds": 120.495375,
+    "bytes": 8872957,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24000/1001"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\referencias\\ghost-rider-2007-transformacao-EuMwB0MTago.mp4",
+    "sha256": "DC040D03C5A2BA7B08CCA9375AFD272E0CEA35A25FCAD62BD8DAD548282D6118",
+    "seconds": 551.934,
+    "bytes": 158680293,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\referencias\\ghost-rider-spirit-trailer-oficial-UUObgxCoUgA.mp4",
+    "sha256": "39A87D101459BDC5C0F44111BD9ABD894004F63623D5DD3052E45DA675D04728",
+    "seconds": 134.194,
+    "bytes": 17267760,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24000/1001"
+      }
+    ],
+    "audio": 1
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\performances-480p\\Seedance 2_5 - RULLE --- ELIMINATE ANY TEXT OR MOTION KEEP ONLY IMAGES AND NO TEXTSIDENTITY _Draft.mp4",
+    "sha256": "2638BCBB50569FC2AAAFF9986DDA8CC698995693BB8DF64E56619E43D114646B",
+    "seconds": 30.041667,
+    "bytes": 12053845,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\performances-480p\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ _Draft.mp4",
+    "sha256": "96DB87ECD6A021DA3FCEF0065BA2096256F6913BDE343571627897C100198447",
+    "seconds": 20.041667,
+    "bytes": 8113044,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\performances-480p\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ _Draft (2).mp4",
+    "sha256": "8E30ECBE8D689ECAC3A2C4FA661654680FD384140C942DF0FE60F911E4F104E6",
+    "seconds": 30.041667,
+    "bytes": 12109242,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\performances-480p\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ _Draft (1).mp4",
+    "sha256": "DC944147F3F4FA44099A75DAC943B585CA1300B4A874BA7D90A4BAFE42C698C6",
+    "seconds": 30.041667,
+    "bytes": 11445084,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\WhatsApp Video 2026-10-31 at 11.42.43.mp4",
+    "sha256": "ABE629DFA880580E5148448AFF0C5ACBC644780C02060111E32897245B935718",
+    "seconds": 30.125,
+    "bytes": 3439672,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 864,
+        "height": 496,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\WhatsApp Video 2026-10-31 at 11.42.42.mp4",
+    "sha256": "D200CEE752CC1E75D77853192D5F82230E7555792044720C2F87944F4395EC7E",
+    "seconds": 30.125,
+    "bytes": 2813809,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 864,
+        "height": 496,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\WhatsApp Video 2026-10-31 at 11.42.42 (2).mp4",
+    "sha256": "606EDFC3AF10D89D1B949A54EC5DD2A1CCEB76E316736FBDCAC6160A8D7183D1",
+    "seconds": 20.125,
+    "bytes": 2109230,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 864,
+        "height": 496,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\WhatsApp Video 2026-10-31 at 11.42.42 (1).mp4",
+    "sha256": "1A0216B70B1743C8E664B4FF506D12C19F9F7B4D5D82FD7CAD924D2247B45C3A",
+    "seconds": 30.125,
+    "bytes": 3121172,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 864,
+        "height": 496,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - RULLE --- ELIMINATE ANY TEXT OR MOTION KEEP ONLY IMAGES AND NO TEXTSIDENTITY _Dra.mp4",
+    "sha256": "2638BCBB50569FC2AAAFF9986DDA8CC698995693BB8DF64E56619E43D114646B",
+    "seconds": 30.041667,
+    "bytes": 12053845,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - mesmo look _ mesma camera nao incluir o textocenacarro em alta velocidade na _Draft.mp4",
+    "sha256": "243B8BA936537A9EE3CE302DF384E16007706CFC4AA241E0939141379D8077E5",
+    "seconds": 15.041667,
+    "bytes": 5573131,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35_ Cooke S7i anamorphic glass_ 2_391_ _Dra.mp4",
+    "sha256": "2DDA645EE2C35EE0B6622DEF398DE613EA089E31D4B8AE299DD0D3D3EBFD482B",
+    "seconds": 15.041667,
+    "bytes": 5450517,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35_  Lomo Anamorphic Glass Vintage_ 2_3 _Dr.mp4",
+    "sha256": "E0DCE08D2BD18785AFB3C494EB20EF46F3F1A9869674F6115CEDC1A781D04128",
+    "seconds": 15.041667,
+    "bytes": 6744664,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ _Dr.mp4",
+    "sha256": "AD6D03CBAC291036C63E65A2232BCE2423184FA7DCC08FB902E5F6F0557C5FA9",
+    "seconds": 5.041667,
+    "bytes": 2607200,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ (3).mp4",
+    "sha256": "8E30ECBE8D689ECAC3A2C4FA661654680FD384140C942DF0FE60F911E4F104E6",
+    "seconds": 30.041667,
+    "bytes": 12109242,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ (2).mp4",
+    "sha256": "DC944147F3F4FA44099A75DAC943B585CA1300B4A874BA7D90A4BAFE42C698C6",
+    "seconds": 30.041667,
+    "bytes": 11445084,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  },
+  {
+    "path": "C:\\TheMASTERBeck\\FORD RAN VERMELHA PERFORMANCES 480P\\midia\\filmes gerados\\alta-definição\\Seedance 2_5 - IDENTITY _ CINEMATIC_ CUT_ ARRI Alexa 35 high-speed 120fps_ shutter angle 45_ (1).mp4",
+    "sha256": "96DB87ECD6A021DA3FCEF0065BA2096256F6913BDE343571627897C100198447",
+    "seconds": 20.041667,
+    "bytes": 8113044,
+    "video": [
+      {
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "audio": 0
+  }
+]
