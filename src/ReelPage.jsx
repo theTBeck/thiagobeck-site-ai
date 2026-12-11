@@ -16,7 +16,7 @@ export default function ReelPage({lang}) {
 
   useEffect(() => {
     document.documentElement.lang=lang==='pt'?'pt-BR':lang;
-    document.title='CINE BECK — Reel';
+    document.title='Thiago Beck — Reel';
     const player=video.current;
     let disposed=false;
     player.play().catch(async error => {
@@ -44,9 +44,9 @@ export default function ReelPage({lang}) {
   }
 
   return <main className="standalone-reel">
-    <div className="standalone-reel-top"><a href={localePath(lang)}>← {tx('reelBack')}</a><span>CINE BECK / REEL</span></div>
+    <div className="standalone-reel-top"><a href={localePath(lang)}>← {tx('reelBack')}</a><span>THIAGO BECK / REEL</span></div>
     <div className="standalone-reel-stage">
-      <video ref={video} src={sitePath('media/hero-reel-novo-v1.mp4')} poster={sitePath('media/hero-reel-novo-v1.jpg')} playsInline autoPlay preload="auto" aria-label="CINE BECK — Reel" onClick={togglePlayback} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onVolumeChange={event=>setMuted(event.currentTarget.muted)} onTimeUpdate={event=>setElapsed(event.currentTarget.currentTime)} onLoadedMetadata={event=>setDuration(event.currentTarget.duration)} onError={()=>setFailed(true)}/>
+      <video ref={video} src={sitePath('media/hero-reel-novo-v1.mp4')} poster={sitePath('media/hero-reel-novo-v1.jpg')} playsInline autoPlay preload="auto" aria-label="Thiago Beck — Reel" onClick={togglePlayback} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onVolumeChange={event=>setMuted(event.currentTarget.muted)} onTimeUpdate={event=>setElapsed(event.currentTarget.currentTime)} onLoadedMetadata={event=>setDuration(event.currentTarget.duration)} onError={()=>setFailed(true)}/>
     </div>
     {failed&&<p className="standalone-reel-error">{tx('reelError')}</p>}
     <div className="standalone-reel-controls">
