@@ -75,6 +75,12 @@
 /* Keep one header layout while the background changes between sections. */
 .site-header { text-transform: uppercase; }
 .site-header .brand-name { font-size: 17.25px; }
+.site-header .brand-wordmark {
+  display: block;
+  height: 24px;
+  width: auto;
+  max-width: min(46vw, 280px);
+}
 .site-header .desktop-links { font-size: 16.1px; }
 .site-header .language-switch button,
 .site-header .menu-toggle .menu-label { font-size: 12.65px; }
@@ -181,6 +187,7 @@
   .menu-toggle .menu-label { font-size: 10px; }
   .site-header .menu-toggle .menu-label { font-size: 11.5px; }
   .site-header .brand-name { font-size: 14.95px; }
+  .site-header .brand-wordmark { height: 18px; }
   .menu-toggle .menu-glyph, .menu-glyph i { width: 18px; }
 }
 @media (max-width:370px) {
@@ -234,7 +241,14 @@
   font-family: var(--font-brand);
   font-weight: 400;
   letter-spacing: .02em;
-  border-bottom: 2px solid #e39a3b;
+  display: inline-block;
+  max-width: 100%;
+}
+.footer-wordmark img {
+  display: block;
+  height: clamp(65px, 14vw, 220px);
+  width: auto;
+  max-width: 100%;
 }
 @media (max-width: 760px) {
   .site-header .brand-name--long { display: none; }
