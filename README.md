@@ -4,14 +4,15 @@ Versão pessoal da landing page, assinada **Thiago Beck**. HTML, React e CSS com
 
 Esta branch **não** deve ser mesclada em `main` nem publicada no GitHub Pages. A versão de empresa permanece intacta em `main` (STUDIO PHOTON).
 
-## Marca (drop-in)
+## Marca (DoiDONNA)
 
-Arquivos em `public/brand/` — a direção de arte (DoiDONNA) pode substituí-los sem alterar código:
+Assinatura oficial em `public/brand/`. O hero continua em CSS (Bebas Neue / Manrope, mesma receita do STUDIO PHOTON). Os SVGs são paths de Bebas Neue 400, sem fonte externa.
 
-- `wordmark-light.svg` / `wordmark-dark.svg` — wordmark Thiago Beck
-- `monogram-light.svg` / `monogram-dark.svg` — monograma **TB**
-- `favicon.svg` — favicon **TB**
-- `og-image.png` — Open Graph 1200×630
+- `thiago-beck-header-claro.svg` / `thiago-beck-header-escuro.svg` — header (24 px)
+- `thiago-beck-wordmark-claro.svg` / `thiago-beck-wordmark-escuro.svg` — lockup THIAGO / BECK
+- `thiago-beck-wordmark-linha-claro.svg` / `thiago-beck-wordmark-linha-escuro.svg` — rodapé + filete `#e39a3b`
+- `favicon/favicon-tb.svg`, `favicon.ico`, `favicon-tb-16.png`, `favicon-tb-32.png`, `apple-touch-icon-180.png`, `favicon-tb-512.png`
+- `og/og-thiago-beck-1200x630.png` — Open Graph 1200×630
 
 ## Desenvolvimento
 
