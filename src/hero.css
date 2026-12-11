@@ -9,18 +9,21 @@
   color: #fff;
   font-family: var(--font-brand);
   font-weight: 400;
-  font-size: clamp(156px, 10.4vw, 196px);
+  font-size: clamp(92px, 11.2vw, 148px);
   line-height: .82;
-  letter-spacing: .01em;
+  letter-spacing: .02em;
+}
+.hero h1 .hero-studio,
+.hero h1 .hero-mark {
+  display: block;
+  overflow: hidden;
+  line-height: .82;
+  margin: 0;
 }
 .hero h1 .hero-studio {
-  display: block;
-  font-size: .22em;
-  letter-spacing: .18em;
-  line-height: 1;
-  margin: 0 0 .12em;
+  font-size: 1em;
+  letter-spacing: .04em;
 }
-.hero h1 .hero-mark { display: block; line-height: .82; margin: 0; }
 .hero-disciplines { white-space: pre-line; }
 .hero-typography { display: contents; }
 .hero .hero-identity { min-width: 0; width: min(642px, 100%); }
@@ -149,7 +152,7 @@
 }
 
 @media (min-width:761px) and (max-width:1100px) {
-  .hero h1 { font-size: clamp(86px, 9vw, 112px); }
+  .hero h1 { font-size: clamp(72px, 8.4vw, 104px); }
   .hero .hero-identity { width: min(560px, 52vw); min-height: 300px; }
   .hero-aside { max-width: 310px; }
   .hero-role { font-size: 14.95px; max-width: 520px; }
@@ -159,7 +162,7 @@
   .header-tools { gap: 15px; }
 }
 @media (max-width:760px) {
-  .hero h1 { font-size: clamp(64px, 18vw, 92px); }
+  .hero h1 { font-size: clamp(56px, 16vw, 84px); }
   .hero .hero-identity { width: 100%; min-height: 0; display: block; }
   .hero-main { bottom: 130px; }
   .hero-top .eyebrow { font-size: 11.5px; max-width: 190px; }
@@ -180,11 +183,11 @@
   .menu-toggle { min-width: 88px; height: 40px; padding: 0 10px; gap: 10px; }
   .menu-toggle .menu-label { font-size: 10px; }
   .site-header .menu-toggle .menu-label { font-size: 11.5px; }
-  .site-header .brand-name { font-size: 14.95px; }
+  .site-header .brand-name { font-size: 13.5px; letter-spacing: .05em; }
   .menu-toggle .menu-glyph, .menu-glyph i { width: 18px; }
 }
 @media (max-width:370px) {
-  .hero h1 { font-size: 64px; }
+  .hero h1 { font-size: 52px; }
   .header-tools { gap: 7px; }
   .brand { gap: 9px; }
   .menu-toggle { min-width: 80px; padding: 0 8px; }
@@ -207,8 +210,9 @@
   transition: opacity .9s ease, transform 1s cubic-bezier(.22,1,.36,1), filter .9s ease;
 }
 .site-header .brand-name--short {
-  font-size: 24px;
-  letter-spacing: .08em;
+  font-size: 22px;
+  letter-spacing: .06em;
+  white-space: nowrap;
 }
 .site-header .brand-name--long {
   font-size: clamp(10px, 1.15vw, 14px);
@@ -233,7 +237,8 @@
 .footer-wordmark {
   font-family: var(--font-brand);
   font-weight: 400;
-  letter-spacing: .02em;
+  font-size: clamp(42px, 11vw, 180px);
+  letter-spacing: .04em;
   border-bottom: 2px solid #e39a3b;
 }
 @media (max-width: 760px) {

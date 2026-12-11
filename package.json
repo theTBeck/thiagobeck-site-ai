@@ -7,7 +7,7 @@
     "dev": "vite --host 127.0.0.1",
     "prepare:content": "node scripts/export-content.mjs && node scripts/prepare.mjs",
     "check:content": "node scripts/export-content.mjs && node scripts/prepare.mjs --check",
-    "build": "npm run prepare:content && vite build && node scripts/locales.mjs",
+    "build": "pnpm run prepare:content && vite build && node scripts/locales.mjs",
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
